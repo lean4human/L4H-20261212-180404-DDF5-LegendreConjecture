@@ -31,8 +31,8 @@
         "locator": "Landau, p. 106, question (4). Chamberland and Straub, Section 1, statement 1.1.",
         "path": "README.md",
         "prior_credit": "Adrien-Marie Legendre is credited with the conjecture. His 1808 Essai discusses an antecedent on primes in short intervals. Edmund Landau explicitly states the positive-integer square-interval question in the proceedings of the 1912 congress. The first proposal year is undetermined. The Formal Conjectures Authors supplied the Lean statement.",
-        "revision": "6f1d15ee9a96564df3b749369915290672b3b353",
-        "sha256": "60d245ea65a31901b1b9f268b1ab70f2cba4834e75e42d960fa3b8f845afb677"
+        "revision": "27cd8023eb31e80a4cd12d71037eb3af96257441",
+        "sha256": "27631803a5b63cd53cc6f169e76cfae2705f9fbdf6d7277f0abda89afa34bcee"
       },
       "state": "preparing",
       "target_digest": "b7b3519f388302d2eb791803d3ac94d3a8bcd33e83f66e4f817ff252c3776773"
