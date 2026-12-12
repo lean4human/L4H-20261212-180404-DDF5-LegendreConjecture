@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The assumption excludes zero and negative integers and includes one.",
+      "clause": "en-domain",
+      "conclusion": "For every n satisfying the guard, the implication requires the prime witness for that same n.",
+      "definitions": "The natural numbers together with the inequality 1 ≤ n represent the positive integers exactly.",
+      "dependencies": "This clause uses the ordinary order on Lean’s natural numbers and the numeral one.",
+      "hypotheses": "The guard 1 ≤ n is the antecedent of the implication and holds precisely for the n described in the excerpt.",
+      "nonvacuity": "The value n = 1 satisfies the guard, so the assumption has an admissible instance.",
+      "quantifiers": "The words “For every such” in the following statement universally quantify the positive integer introduced by this assumption.",
+      "scope_and_credit": "The domain matches Landau’s positive integers on printed page 106 and Chamberland and Straub’s statement 1.1. The pinned Formal Conjectures Authors use the equivalent bounded binder.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both endpoints are excluded, and the first required interval is (1, 4), with 2 as a prime witness.",
+      "clause": "en-statement",
+      "conclusion": "The conjunction requires both strict interval membership and primality of the same p, establishing the exact existence claim in the English text.",
+      "definitions": "The interval Set.Ioo (n ^ 2) ((n + 1) ^ 2) uses n and its successor as the bases of the two squares. Nat.Prime p is the ordinary prime predicate on the natural-number witness.",
+      "dependencies": "The assertion uses only the imported natural-number operations, open-interval membership and primality. The upstream theorem body is a placeholder and is not needed to express the proposition.",
+      "hypotheses": "The phrase “such n” refers to the positive integers in the definitions section, which the Lean implication restricts by 1 ≤ n.",
+      "nonvacuity": "Every permitted n gives endpoints that differ by 2n + 1, so the interval has candidates. The primality conjunct imposes the substantive condition on those candidates.",
+      "quantifiers": "The universal binder ranges over n, and the existential binder is inside its scope so that the prime p may depend on n.",
+      "scope_and_credit": "This is the full claim attributed to Legendre and posed by Landau. Lines 34–40 of the pinned Formal Conjectures file formalize the same claim, and the separate conditional and eventual statements in that file have narrower conclusions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The smallest admissible index is one. Zero fails the guard and negative integers are outside the natural-number domain.",
+      "clause": "zh-domain",
+      "conclusion": "Each n meeting that antecedent is subject to the following existential prime requirement.",
+      "definitions": "The phrase “正整数” denotes the positive integers, encoded as natural numbers satisfying 1 ≤ n.",
+      "dependencies": "The translation requires only the standard natural-number order to interpret the positivity guard.",
+      "hypotheses": "The Chinese assumption supplies exactly the antecedent 1 ≤ n for each n in the Lean proposition.",
+      "nonvacuity": "The index 1 meets the stated positivity condition, and the rule also admits every larger natural number.",
+      "quantifiers": "The following sentence uses “对每个这样的” to quantify universally over the n introduced by this assumption.",
+      "scope_and_credit": "The Chinese assumption preserves the positive-integer domain explicitly stated by Landau and by Chamberland and Straub.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The candidate p may equal neither endpoint. When n = 1, p = 2 satisfies the displayed strict inequalities and the prime predicate.",
+      "clause": "zh-statement",
+      "conclusion": "The two less-than signs give the bounds of the open interval, and “素数” corresponds to Nat.Prime p for the same witness.",
+      "definitions": "The symbol p denotes the natural-number prime witness. Set.Ioo uses the two bounds obtained by squaring n and n + 1, with the addition inside the second square.",
+      "dependencies": "The Chinese formula has the same powers, addition, and comparison signs as the English formula. The Lean text reads those relations via the natural-number operations and Set.Ioo in Mathlib.",
+      "hypotheses": "The words “这样的” refer to the preceding positive-integer assumption and are implemented by the guard 1 ≤ n.",
+      "nonvacuity": "For every allowed n the interval contains the integer n squared plus one, although the witness must be prime and can be a different integer.",
+      "quantifiers": "The phrase “对每个这样的” makes n universal, and “都存在素数” requires a witness for each admissible n, in the same order as the Lean binders.",
+      "scope_and_credit": "The Chinese statement retains the complete positive-integer conjecture credited to Legendre. Oppermann’s two-subinterval requirement and the real-variable variant described after statement 1.1 are separate claims.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9a198c6b84253412ccb6b058dcdbd71f7c70d72be087f68d1d271897dc819500",
+  "repository": "lean4human/L4H-20261212-180404-DDF5-LegendreConjecture",
+  "reviewer_operation": "site-review--YAgBsZJ0G0Pgx0in3ThZr3VbtNKxWemlGDfE4c9cbw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Landau’s question (4), Chamberland and Straub’s statement 1.1, and the opening paragraph of the supplied MathWorld snapshot agree on the universal positive-integer question. In each language the frozen manuscript states the positive-integer domain separately and then gives the full prime existence claim with both strict inequalities. The Lean target implements all four elements: the universal quantifier, the positive-integer guard, the existential prime witness, and the open interval bounded by the consecutive squares. The bounded binders in the pinned Formal Conjectures declaration have the same scope as the implication and conjunction in the frozen target. The proof direction would settle the existence question for every admissible index. A disproof would establish that some admissible index has no prime in its interval. Desboves’s 1855 Corollary II is an earlier explicit printed formulation found in the checked references, and its argument depends on a premise he acknowledged as unproved. Chamberland and Straub credit Legendre and the checked sources leave the first proposal year undetermined.",
+  "source_digest": "27631803a5b63cd53cc6f169e76cfae2705f9fbdf6d7277f0abda89afa34bcee",
+  "target_id": "proposition"
+}

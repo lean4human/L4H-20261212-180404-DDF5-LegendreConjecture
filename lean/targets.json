@@ -24,6 +24,30 @@
           "value": "将每两个相邻正整数平方之间严格存在素数的全称断言固定为一个命题，使证明与反例都能对照同一题面验证。"
         }
       },
+      "review": {
+        "boundary_cases": "At n = 0 the guard is false. At n = 1 the guard is true and p = 2 lies in (1, 4). The open interval excludes both square endpoints for every admissible n.",
+        "correspondence": {
+          "conclusion": "For each admissible n, the target requires a natural number p that is strictly between n squared and its successor squared and is prime.",
+          "correspondence": "The two manuscript languages express the same positive-integer hypothesis and strict inequalities. The frozen target expands the bounded binders of LegendreConjecture.legendre_conjecture at the pinned revision into a natural-number binder with an implication and an existential binder with a conjunction.",
+          "definitions": "Both endpoints are computed in the natural numbers. Membership in Set.Ioo (n ^ 2) ((n + 1) ^ 2) means that both bounding inequalities are strict, and Nat.Prime p expresses ordinary primality of the natural number p.",
+          "hypotheses": "The hypothesis 1 ≤ n selects precisely the positive integers among the natural numbers. The target imposes this condition for each n.",
+          "reviewer": "site-review--YAgBsZJ0G0Pgx0in3ThZr3VbtNKxWemlGDfE4c9cbw",
+          "scope": "The target covers the full, unconditional positive-integer conjecture. Its negation is equivalent, in classical logic, to the existence of a positive integer whose corresponding interval contains no prime.",
+          "source_statement": "Landau’s question (4) on printed page 106 and Chamberland and Straub’s statement 1.1 ask whether a prime lies between the squares of each positive integer and its successor."
+        },
+        "dependencies": "The frozen declaration imports Mathlib and uses natural-number arithmetic and order, Set.Ioo and Nat.Prime. The proposition is closed and does not invoke an upstream proof or any hypothesis about prime gaps.",
+        "domains": "The index and witness are natural numbers. Every positive integer is represented by the natural-number index under the guard, and every ordinary prime number is represented by Nat.Prime.",
+        "evidence": {
+          "audit_sha256": "2d0dfbf2f854867d8b76acdbead05efe5f022746de6d266355644f9684f520a8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9a198c6b84253412ccb6b058dcdbd71f7c70d72be087f68d1d271897dc819500"
+        },
+        "nonvacuity": "The hypothesis is satisfied, for example, by n = 1. In general the interval has length 2n + 1 and contains exactly 2n integers, each of which must pass the primality condition to serve as a witness.",
+        "preparer": "site-publication-27cd8023eb31e80a4cd12d71037eb3af96257441",
+        "reviewer": "site-review--YAgBsZJ0G0Pgx0in3ThZr3VbtNKxWemlGDfE4c9cbw",
+        "source_sha256": "27631803a5b63cd53cc6f169e76cfae2705f9fbdf6d7277f0abda89afa34bcee",
+        "target_digest": "b7b3519f388302d2eb791803d3ac94d3a8bcd33e83f66e4f817ff252c3776773"
+      },
       "source": {
         "authors": [
           "Adrien-Marie Legendre"
@@ -34,7 +58,7 @@
         "revision": "27cd8023eb31e80a4cd12d71037eb3af96257441",
         "sha256": "27631803a5b63cd53cc6f169e76cfae2705f9fbdf6d7277f0abda89afa34bcee"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b7b3519f388302d2eb791803d3ac94d3a8bcd33e83f66e4f817ff252c3776773"
     }
   }
