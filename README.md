@@ -1,3 +1,19 @@
+# Legendre's conjecture
+
+## Original statement
+
+For every such $n$, there is a prime number $p$ such that $n^2 < p < (n+1)^2$.
+
+## Source or original work
+
+Edmund Landau, Proceedings of the Fifth International Congress of Mathematicians, vol. 1 (1913), p. 106, question (4). Marc Chamberland and Armin Straub, Weakening the Legendre Conjecture (2026), statement 1.1.
+
+## Definitions and assumptions
+
+Let $n$ be a positive integer.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
